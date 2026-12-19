@@ -1,0 +1,16 @@
+{
+  "run_finished": "2026-11-15 19:53:13",
+  "total_runtime_min": 36.5,
+  "quick_mode": false,
+  "n_defect_maps": 25519,
+  "n_train_balanced": 24000,
+  "n_test": 6380,
+  "cnn_end_to_end_test_accuracy": 84.62,
+  "best_ensemble": {
+    "name": "Stacking (KNN+DT+MLP -> LR)",
+    "feature_set": "Feature Fusion",
+    "accuracy": 90.78,
+    "macro_F1": 0.873
+  },
+  "nine_class_accuracy": 90.12
+}

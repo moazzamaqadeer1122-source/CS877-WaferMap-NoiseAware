@@ -1,0 +1,42 @@
+{
+  "run_finished": "2026-12-18 22:30:41",
+  "runtime_min": 87.9,
+  "quick_mode": false,
+  "seeds": [
+    42,
+    0,
+    1,
+    2,
+    3
+  ],
+  "sweep_seeds": [
+    42,
+    0,
+    1
+  ],
+  "n_maps": 25519,
+  "train_flip": 0.03,
+  "files": [
+    "fig_confusion_10.png",
+    "fig_errors.png",
+    "fig_noise_curve.png",
+    "fig_perclass_gain.png",
+    "fig_sweep.png",
+    "raw_all_methods.csv",
+    "raw_cnn.csv",
+    "raw_cost.csv",
+    "raw_cost_cnn.csv",
+    "raw_main.csv",
+    "raw_sweep.csv",
+    "table_confusion_10_base.csv",
+    "table_confusion_10_ours.csv",
+    "table_cost.csv",
+    "table_cost_features.csv",
+    "table_fixed_broken.csv",
+    "table_gain.csv",
+    "table_hidden_settings.csv",
+    "table_main.csv",
+    "table_perclass.csv",
+    "table_sweep.csv"
+  ]
+}

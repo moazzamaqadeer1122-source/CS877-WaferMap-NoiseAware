@@ -1,0 +1,9 @@
+,train_original,train_balanced,test
+Center,3220,3000,1074
+Donut,416,3000,139
+Edge-Loc,3892,3000,1297
+Edge-Ring,7260,3000,2420
+Loc,2695,3000,898
+Random,649,3000,217
+Scratch,895,3000,298
+Near-full,112,3000,37

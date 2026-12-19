@@ -1,0 +1,6 @@
+noise,gain_acc_mean,gain_acc_std,gain_f1_mean,gain_f1_std,seeds_with_gain,baseline_seed_std,passes_2x_std_test
+0.0,0.15,0.529,0.001,0.008,2,0.371,False
+0.01,0.313,0.458,0.002,0.005,3,0.287,False
+0.03,0.765,0.445,0.008,0.006,5,0.444,False
+0.05,1.395,0.558,0.018,0.013,5,0.189,True
+0.1,2.715,0.758,0.042,0.008,5,0.201,True

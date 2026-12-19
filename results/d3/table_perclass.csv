@@ -1,0 +1,5 @@
+noise,method,Center_mean,Center_std,Donut_mean,Donut_std,Edge-Loc_mean,Edge-Loc_std,Edge-Ring_mean,Edge-Ring_std,Loc_mean,Loc_std,Random_mean,Random_std,Scratch_mean,Scratch_std,Near-full_mean,Near-full_std
+0.0,Baseline (soft voting),0.962,0.001,0.852,0.026,0.859,0.008,0.976,0.003,0.796,0.011,0.901,0.013,0.775,0.012,0.923,0.018
+0.0,Noise-aware training (ours),0.962,0.004,0.856,0.028,0.865,0.007,0.978,0.001,0.794,0.01,0.91,0.021,0.765,0.029,0.922,0.024
+0.1,Baseline (soft voting),0.904,0.005,0.66,0.051,0.747,0.006,0.941,0.005,0.645,0.009,0.593,0.024,0.439,0.022,0.886,0.046
+0.1,Noise-aware training (ours),0.913,0.009,0.732,0.033,0.772,0.011,0.956,0.002,0.664,0.014,0.703,0.022,0.51,0.023,0.904,0.056

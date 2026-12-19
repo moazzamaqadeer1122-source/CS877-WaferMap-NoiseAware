@@ -1,0 +1,9 @@
+setting,weights,accuracy,macro_F1,test_tuned_weights_DIAG,any_member_correct_DIAG
+A Reproduction (baseline),"(2, 1, 3)",90.768,0.871,90.893,95.455
+B KNN k = 4 (paper Table 23),"(1, 1, 3)",90.721,0.871,91.019,95.408
+C No feature scaling,"(1, 1, 1)",86.082,0.824,86.818,93.715
+D Wider weight grid 1..5,"(2, 1, 3)",90.768,0.871,90.893,95.455
+E Oversample to majority size,"(2, 1, 3)",90.423,0.868,90.502,95.737
+F No balancing,"(1, 1, 2)",91.144,0.877,91.144,95.752
+G KNN on Radon-mean features,"(1, 1, 2)",90.69,0.875,90.69,95.47
+H MLP with two hidden layers,"(2, 1, 3)",90.11,0.867,90.329,95.188

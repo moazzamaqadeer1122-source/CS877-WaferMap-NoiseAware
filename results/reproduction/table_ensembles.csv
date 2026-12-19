@@ -1,0 +1,16 @@
+feature_set,ensemble,accuracy,precision,recall,macro_F1,train_time_s
+Radon (mean),Hard voting (SVC+DT+MLP),75.721,0.6895,0.7652,0.6971,36.237
+Radon (mean),"Weighted soft voting (KNN+DT+MLP, w=[1, 1, 1])",79.4201,0.7177,0.7806,0.7362,13.6815
+Radon (mean),Stacking (KNN+DT+MLP -> LR),81.2382,0.7476,0.7579,0.7484,51.9455
+Radon (mean),"Bagging (DT, 20 estimators)",77.8527,0.7004,0.7604,0.7146,5.9026
+Radon (mean),"AdaBoost (DT, 50 estimators)",80.1254,0.7309,0.7337,0.7286,24.1712
+Feature Fusion,Hard voting (SVC+DT+MLP),88.1661,0.8266,0.8718,0.8456,45.3235
+Feature Fusion,"Weighted soft voting (KNN+DT+MLP, w=[2, 1, 3])",90.768,0.8607,0.8824,0.8706,30.0848
+Feature Fusion,Stacking (KNN+DT+MLP -> LR),90.7837,0.8739,0.8719,0.8727,70.8824
+Feature Fusion,"Bagging (DT, 20 estimators)",86.4107,0.8107,0.8507,0.8283,8.9678
+Feature Fusion,"AdaBoost (DT, 50 estimators)",88.2602,0.8588,0.8549,0.8555,62.5528
+Feature Fusion + Convolutional,Hard voting (SVC+DT+MLP),89.185,0.8539,0.8625,0.8577,31.269
+Feature Fusion + Convolutional,"Weighted soft voting (KNN+DT+MLP, w=[1, 1, 3])",89.373,0.8627,0.852,0.8567,18.9374
+Feature Fusion + Convolutional,Stacking (KNN+DT+MLP -> LR),89.4201,0.8642,0.8532,0.8581,52.7045
+Feature Fusion + Convolutional,"Bagging (DT, 20 estimators)",87.163,0.832,0.8503,0.8405,18.7727
+Feature Fusion + Convolutional,"AdaBoost (DT, 50 estimators)",89.1536,0.8744,0.8553,0.8639,129.4014

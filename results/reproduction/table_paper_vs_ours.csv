@@ -1,0 +1,11 @@
+model,feature_set,paper_accuracy,our_accuracy,difference
+KNN (k=6),Radon (mean),82.82,77.13,-5.69
+SVC (gamma=0.001),Feature Fusion + Convolutional,81.91,88.17,6.26
+CategoricalNB,Feature Fusion + Convolutional,62.55,73.07,10.52
+Decision Tree (depth 14),Feature Fusion,84.89,82.37,-2.52
+MLP (150),Feature Fusion,85.88,90.28,4.4
+Hard voting,Feature Fusion,49.58,88.17,38.59
+Weighted soft voting,Feature Fusion,95.09,90.77,-4.32
+Stacking,Radon (mean),67.0,81.24,14.24
+Bagging (DT),Feature Fusion,89.0,86.41,-2.59
+AdaBoost (DT),Feature Fusion,91.0,88.26,-2.74

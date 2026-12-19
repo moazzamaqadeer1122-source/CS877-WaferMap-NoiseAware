@@ -1,0 +1,6 @@
+LSWMD.pkl
+results_d3/
+results_d3.zip
+*.pyc
+__pycache__/
+.ipynb_checkpoints/

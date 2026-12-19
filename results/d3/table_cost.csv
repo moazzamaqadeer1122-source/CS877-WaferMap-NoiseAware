@@ -1,0 +1,5 @@
+method,train_rows,fit_time_s_mean,fit_time_s_std,extra_feature_time_s,model_size_kb,infer_ms_mean,infer_ms_std,mlp_parameters,feature_ms_per_wafer,parameters
+Baseline (soft voting),24000,38.308,9.141,0.0,11651.757,0.093,0.006,10208.0,6.79,
+Noise-aware training (ours),48000,90.295,13.288,76.199,22942.301,0.187,0.007,10208.0,6.79,
+"CBAM-CNN (Khatun et al. 2026, re-impl.)",24000,30.67,7.447,,601.648,0.126,0.177,,,154022.0
+CBAM-CNN + noise-aware training,48000,47.103,8.955,,601.648,0.109,0.125,,,154022.0

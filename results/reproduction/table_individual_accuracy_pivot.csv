@@ -1,0 +1,8 @@
+feature_set,KNN,SVC,CategoricalNB,DT,MLP
+Convolutional-based,84.92,85.3,74.33,81.83,86.9
+Density,79.67,64.36,57.7,71.03,80.82
+Feature Fusion,84.33,82.46,64.98,82.37,90.28
+Feature Fusion + Convolutional,86.97,88.17,73.07,84.83,88.84
+Geometry,60.16,41.14,44.67,62.26,58.31
+Radon (mean),77.13,63.97,58.56,73.6,79.34
+Radon (std),71.66,58.86,54.64,67.1,71.76

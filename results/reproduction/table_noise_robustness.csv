@@ -1,0 +1,21 @@
+noise_level,model,accuracy,macro_F1
+0.0,DT,82.367,0.785
+0.0,MLP,90.282,0.865
+0.0,Soft voting,90.768,0.871
+0.0,Soft voting + noise-augmented training,90.204,0.863
+0.01,DT,81.52,0.772
+0.01,MLP,89.357,0.851
+0.01,Soft voting,89.937,0.862
+0.01,Soft voting + noise-augmented training,89.671,0.86
+0.03,DT,79.561,0.751
+0.03,MLP,88.166,0.834
+0.03,Soft voting,88.636,0.845
+0.03,Soft voting + noise-augmented training,88.981,0.849
+0.05,DT,76.583,0.718
+0.05,MLP,86.755,0.815
+0.05,Soft voting,87.179,0.822
+0.05,Soft voting + noise-augmented training,87.962,0.834
+0.1,DT,65.235,0.605
+0.1,MLP,79.295,0.708
+0.1,Soft voting,80.705,0.724
+0.1,Soft voting + noise-augmented training,82.665,0.759

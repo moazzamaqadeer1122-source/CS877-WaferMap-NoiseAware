@@ -1,0 +1,21 @@
+noise,method,acc_mean,acc_std,f1_mean,f1_std
+0.0,Baseline (soft voting),90.94,0.371,0.881,0.006
+0.0,"CBAM-CNN (Khatun et al. 2026, re-impl.)",83.154,1.021,0.791,0.01
+0.0,CBAM-CNN + noise-aware training,84.094,0.271,0.796,0.007
+0.0,Noise-aware training (ours),91.091,0.463,0.881,0.011
+0.01,Baseline (soft voting),90.451,0.287,0.875,0.005
+0.01,"CBAM-CNN (Khatun et al. 2026, re-impl.)",82.245,1.142,0.782,0.011
+0.01,CBAM-CNN + noise-aware training,83.188,0.302,0.786,0.006
+0.01,Noise-aware training (ours),90.765,0.515,0.877,0.009
+0.03,Baseline (soft voting),88.953,0.444,0.855,0.005
+0.03,"CBAM-CNN (Khatun et al. 2026, re-impl.)",80.329,1.569,0.764,0.011
+0.03,CBAM-CNN + noise-aware training,81.668,0.572,0.771,0.005
+0.03,Noise-aware training (ours),89.718,0.445,0.863,0.008
+0.05,Baseline (soft voting),87.176,0.189,0.83,0.01
+0.05,"CBAM-CNN (Khatun et al. 2026, re-impl.)",78.013,1.393,0.74,0.014
+0.05,CBAM-CNN + noise-aware training,79.743,0.736,0.752,0.012
+0.05,Noise-aware training (ours),88.571,0.49,0.848,0.012
+0.1,Baseline (soft voting),80.426,0.201,0.727,0.006
+0.1,"CBAM-CNN (Khatun et al. 2026, re-impl.)",69.52,2.184,0.665,0.018
+0.1,CBAM-CNN + noise-aware training,71.865,3.079,0.68,0.02
+0.1,Noise-aware training (ours),83.141,0.577,0.769,0.012

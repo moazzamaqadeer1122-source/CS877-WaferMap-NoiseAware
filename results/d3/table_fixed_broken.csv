@@ -1,0 +1,5 @@
+type,count
+fixed at 10% noise,314
+broken at 10% noise,179
+fixed on clean,130
+broken on clean,132
